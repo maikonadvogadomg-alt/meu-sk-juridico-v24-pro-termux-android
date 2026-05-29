@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
+    <title>SK Jurídico — Assistente Jurídico</title>
+
+    <!-- PWA Meta -->
+    <meta name="application-name" content="SK Jurídico" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="SK Jurídico" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#111a0e" />
+    <meta name="msapplication-TileColor" content="#111a0e" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- SEO / Description -->
+    <meta name="description" content="Assistente jurídico com IA para advogados brasileiros" />
+    <meta name="author" content="Maikon Caldeira OAB/MG 183712" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="apple-touch-icon" href="icons/icon-192x192.svg" />
+    <link rel="apple-touch-icon" sizes="152x152" href="icons/icon-152x152.svg" />
+    <link rel="apple-touch-icon" sizes="144x144" href="icons/icon-144x144.svg" />
+    <link rel="apple-touch-icon" sizes="128x128" href="icons/icon-128x128.svg" />
+    <link rel="apple-touch-startup-image" href="icons/icon-512x512.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/juridico/assets/index-Yb9UwORp.js"></script>
+    <link rel="stylesheet" crossorigin href="/juridico/assets/index-CV6QfelB.css">
+  <link rel="manifest" href="/juridico/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/juridico/registerSW.js"></script><script>
+(function(){
+  var _fetch=window.fetch;
+  window.fetch=function(url,opts){
+    if(typeof url==='string'&&(url.startsWith('http://')||url.startsWith('https://'))){
+      var proxies=[
+        'https://api.allorigins.win/raw?url=',
+        'https://corsproxy.io/?',
+        'https://api.codetabs.com/v1/proxy?quest='
+      ];
+      var idx=0;
+      function tryNext(){
+        if(idx>=proxies.length)return _fetch(url,opts);
+        var p=proxies[idx++];
+        return _fetch(p+encodeURIComponent(url),opts).catch(tryNext);
+      }
+      return tryNext();
+    }
+    return _fetch(url,opts);
+  };
+})();
+</script>
+
+  <!-- PWA Android -->
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#6366f1" />
+  <meta name="mobile-web-app-capable" content="yes" />
+</head>
+  <body>
+    <div id="root"></div>
+  
+  <!-- Service Worker -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>

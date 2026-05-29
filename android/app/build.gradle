@@ -1,0 +1,30 @@
+apply plugin: 'com.android.application'
+apply plugin: 'kotlin-android'
+android {
+    namespace 'com.meuapp.meu-sk-juridico-v24-pro-termux'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.meuapp.meu-sk-juridico-v24-pro-termux'
+        minSdk 22
+        targetSdk 34
+        versionCode 3
+        versionName '3.0.5'
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+dependencies {
+    implementation 'com.getcapacitor:capacitor-android:6.1.2'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.coordinatorlayout:coordinatorlayout:1.2.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.webkit:webkit:1.11.0'
+}

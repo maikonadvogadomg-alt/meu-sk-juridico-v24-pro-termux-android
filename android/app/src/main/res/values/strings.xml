@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Meu SK Juridico v24 Pro Termux</string>
+  <string name="title_activity_main">Meu SK Juridico v24 Pro Termux</string>
+  <string name="custom_url_scheme">commeuappmeu-sk-juridico-v24-pro-termux</string>
+</resources>
